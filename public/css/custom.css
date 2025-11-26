@@ -1,0 +1,207 @@
+/* -----------------------------------------------------
+   GLOBAL LIGHT THEME
+----------------------------------------------------- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f2f5ff; /* Light cool background */
+    color: #1a1a1a;
+    min-height: 100vh;
+}
+
+/* -----------------------------------------------------
+   HEADER
+----------------------------------------------------- */
+.header-gradient {
+    background: linear-gradient(95deg, #6e45e2, #3a86ff);
+    border-radius: 14px;
+    color: white;
+}
+
+.title-gradient {
+    background: linear-gradient(to right, #ffffff, #e6e9ff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* -----------------------------------------------------
+   CARD (Light)
+----------------------------------------------------- */
+.custom-card {
+    background: white;
+    border-radius: 14px;
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+    color: #1a1a1a;
+}
+
+/* -----------------------------------------------------
+   FORM INPUTS
+----------------------------------------------------- */
+.custom-select,
+.code-box {
+    background: #f9faff;
+    border: 1px solid #d4daf7;
+    color: #1a1a1a;
+    border-radius: 8px;
+}
+
+.code-box {
+    min-height: 170px;
+    font-family: "Courier New", monospace;
+    color: #262d45;
+}
+
+.form-label {
+    color: #394270 !important;
+    font-weight: 500;
+}
+
+/* -----------------------------------------------------
+   BUTTON
+----------------------------------------------------- */
+.gradient-btn {
+    background: linear-gradient(95deg, #6e45e2, #3a86ff);
+    color: #ffffff !important;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+.gradient-btn:hover {
+    opacity: 0.9;
+}
+
+/* -----------------------------------------------------
+   EXPLANATION BOX
+----------------------------------------------------- */
+.explanation-box {
+    background: #f5f7ff;
+    border-left: 4px solid #3a86ff;
+    border-radius: 10px;
+}
+
+.explanation-box h5 {
+    color: #2b2f4b;
+}
+
+/* -----------------------------------------------------
+   HISTORY (light)
+----------------------------------------------------- */
+.history-box {
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+.history-item {
+    background: #eef2ff;
+    padding: 12px;
+    border-left: 4px solid #6e45e2;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.history-item strong {
+    color: #3b3f63;
+}
+
+.history-item pre {
+    color: #2a2f4d;
+}
+
+.history-item p {
+    color: #333;
+}
+
+#emptyMessage {
+    color: #6c78a8;
+}
+
+/* -----------------------------------------------------
+   STATISTICS SECTION (light)
+----------------------------------------------------- */
+#statisticsSection h4 {
+    color: #333 !important;
+}
+
+#statisticsSection p {
+    color: #666 !important;
+}
+
+.chart-area {
+    height: 260px;
+}
+
+/* -----------------------------------------------------
+   SCROLLBAR (light)
+----------------------------------------------------- */
+.history-box::-webkit-scrollbar {
+    width: 8px;
+}
+
+.history-box::-webkit-scrollbar-thumb {
+    background: linear-gradient(#6e45e2, #3a86ff);
+    border-radius: 10px;
+}
+
+.history-box::-webkit-scrollbar-track {
+    background: #e2e6ff;
+}
+
+/* LIGHT MODE LOGIN PAGE */
+.login-light-bg {
+    background: #eef2ff;
+}
+
+.login-light-card {
+    max-width: 900px;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.light-gradient-panel {
+    background: linear-gradient(135deg, #6e45e2, #3a86ff);
+    color: white;
+}
+
+.login-light-logo {
+    width: 100px;
+    height: 100px;
+    background: rgba(255,255,255,0.25);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-light-logo i {
+    font-size: 2.5rem;
+    color: white;
+}
+
+.login-form-area-light {
+    border-left: 1px solid rgba(0,0,0,0.07);
+}
+
+.light-gradient-btn {
+    background: linear-gradient(95deg, #6e45e2, #3a86ff);
+    border: none;
+}
+
+.light-gradient-btn:hover {
+    opacity: 0.9;
+}
+
+/* Light tabs */
+.nav-tabs .nav-link {
+    border: none;
+    padding: 12px 0;
+    color: #6c6f88;
+}
+
+.nav-tabs .nav-link.active {
+    background: linear-gradient(95deg, #6e45e2, #3a86ff);
+    color: white !important;
+    border-radius: 8px;
+}
+

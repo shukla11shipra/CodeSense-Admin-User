@@ -1,0 +1,297 @@
+/* -------------------------
+   GLOBAL
+--------------------------*/
+:root {
+    --sidebar-bg: #1f2536;
+    --main-bg: #f2f6fb;
+    --card-bg: #ffffff;
+    --accent: #3b82f6;
+    --muted: #9aa3b2;
+    --rounded: 14px;
+    --shadow-soft: 0 8px 20px rgba(15,23,42,0.06);
+    --font: 'Poppins', sans-serif;
+
+    /* Pastel Language Colors */
+    --python-pastel: #A8D1FF;
+    --js-pastel: #CFF7E1;
+    --java-pastel: #FFF1B8;
+    --cpp-pastel: #FFD6EB;
+    --php-pastel: #E9DEFF;
+}
+
+/* Base */
+body {
+    font-family: var(--font);
+    background: var(--main-bg);
+    color: #0f1724;
+}
+
+/* -------------------------
+   LOGIN PAGE
+--------------------------*/
+.admin-login-bg {
+    background: linear-gradient(to right bottom, #4361ee, #3a0ca3);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 450px;
+}
+
+.login-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: var(--shadow-soft);
+}
+
+.login-logo {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.login-logo .graphic {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem;
+    background: linear-gradient(135deg, #3a0ca3, #4361ee);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-logo i {
+    font-size: 2.4rem;
+    color: white;
+}
+
+.login-logo h1 {
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+.input-group {
+    margin-bottom: 1.2rem;
+}
+
+.input-group label {
+    font-weight: 500;
+}
+
+.input-field {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    transition: 0.2s;
+}
+
+.input-field:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.25);
+}
+
+.login-button {
+    width: 100%;
+    padding: 0.9rem;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    font-weight: 600;
+    background: linear-gradient(to right, #4361ee, #3a0ca3);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.login-button:hover {
+    background: linear-gradient(to right, #3a0ca3, #2435ea);
+}
+
+
+/* -------------------------
+   DASHBOARD LAYOUT
+--------------------------*/
+.admin-app {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.admin-sidebar {
+    width: 260px;
+    background: var(--sidebar-bg);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #6ee7b7, #60a5fa);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-title {
+    font-weight: 700;
+}
+
+.brand-sub {
+    font-size: 12px;
+    color: rgba(255,255,255,0.6);
+}
+
+.nav-link {
+    color: rgba(255,255,255,0.75);
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.nav-link:hover {
+    background: rgba(255,255,255,0.06);
+    color: white;
+}
+
+.nav-link.active {
+    background: rgba(255,255,255,0.09);
+    color: white !important;
+    border-left: 4px solid #4ade80;
+}
+
+
+/* MAIN CONTENT */
+.admin-main {
+    flex: 1;
+    background: var(--main-bg);
+}
+
+/* HEADER */
+.search-pill {
+    background: white;
+    border-radius: 40px;
+    padding: 8px 14px;
+    box-shadow: var(--shadow-soft);
+    display: flex;
+    align-items: center;
+}
+
+.search-pill input {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* -------------------------
+   STAT CARDS
+--------------------------*/
+.stat-card {
+    background: var(--card-bg);
+    border-radius: var(--rounded);
+    box-shadow: var(--shadow-soft);
+    border: 1px solid #eef2f6;
+}
+
+.icon-box {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.icon-box.blue { background: linear-gradient(135deg,#cfe4ff,#4b86f6); color:#19406a; }
+.icon-box.green { background: linear-gradient(135deg,#dff8ef,#6de2b2); color:#135c41; }
+.icon-box.yellow { background: linear-gradient(135deg,#fff7d6,#ffd88a); color:#6d4a00; }
+.icon-box.pink { background: linear-gradient(135deg,#ffe8ef,#ffb6d5); color:#5a2b35; }
+
+.stat-value {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* -------------------------
+   CHART CARDS
+--------------------------*/
+.chart-card {
+    background: var(--card-bg);
+    border-radius: 16px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid #eef2f6;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+}
+
+#trend-legend div {
+    margin-right: 12px;
+}
+
+
+/* -------------------------
+   LANGUAGE CARDS
+--------------------------*/
+.lang-card {
+    background: white;
+    border-radius: 14px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid #eef2f6;
+    padding: 16px;
+}
+
+.lang-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.lang-icon.python { background: var(--python-pastel); color:#255c96; }
+.lang-icon.js { background: var(--js-pastel); color:#1f8f52; }
+.lang-icon.java { background: var(--java-pastel); color:#b07a1a; }
+.lang-icon.cpp { background: var(--cpp-pastel); color:#b04262; }
+.lang-icon.php { background: var(--php-pastel); color:#6e2fb2; }
+
+/* -------------------------
+   TABLE
+--------------------------*/
+.table thead th {
+    font-weight: 600;
+}
+
+.table td {
+    padding: 14px 10px;
+}
+
+.badge {
+    padding: 6px 10px;
+    font-size: 12px;
+    border-radius: 10px;
+}

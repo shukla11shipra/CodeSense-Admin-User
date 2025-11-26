@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Sense | AI Code Explanation</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+
+    <!-- ECharts -->
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.2/dist/echarts.min.js"></script>
+</head>
+
+<body class="bg-dark-gradient">
+
+    <!-- MAIN CONTAINER -->
+    <div class="container py-4">
+
+        <!-- HEADER -->
+        <header class="header-gradient text-center py-4 shadow-lg mb-4">
+            <h1 class="display-4 fw-bold title-gradient">Code Sense</h1>
+            <p class="lead text-light">AI-Powered Code Explanation Tool</p>
+        </header>
+
+        <!-- MAIN GRID -->
+        <div class="row g-4">
+
+            <!-- LEFT COLUMN -->
+            <div class="col-lg-6">
+                <div class="card custom-card shadow-lg p-4">
+
+                    <!-- LANGUAGE SELECTOR -->
+                    <label class="form-label text-secondary">Select Programming Language</label>
+                    <select id="language" class="form-select mb-3 custom-select">
+                        <option value="python">Python</option>
+                        <option value="javascript">JavaScript</option>
+                        <option value="java">Java</option>
+                        <option value="csharp">C#</option>
+                        <option value="cplusplus">C++</option>
+                        <option value="php">PHP</option>
+                        <option value="swift">Swift</option>
+                        <option value="typescript">TypeScript</option>
+                        <option value="ruby">Ruby</option>
+                        <option value="go">Go</option>
+                    </select>
+
+                    <!-- TEXTAREA -->
+                    <textarea id="codeInput" class="form-control code-box mb-3" placeholder="Paste your code here..."></textarea>
+
+                    <!-- BUTTON -->
+                    <button id="explainBtn" class="btn gradient-btn w-100 mb-3">
+                        <i class="fas fa-magic"></i> Generate Explanation
+                    </button>
+
+                    <!-- EXPLANATION BOX -->
+                    <div class="explanation-box p-3 mt-3">
+                        <h5 class="mb-2"><i class="fas fa-lightbulb"></i> Code Explanation</h5>
+                        <p id="explanationOutput" class="text-secondary">
+                            Your explanation will appear here...
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="col-lg-6">
+                <div class="card custom-card shadow-lg p-4">
+
+                    <h4 class="mb-3"><i class="fas fa-history"></i> History</h4>
+
+                    <div id="historyList" class="history-box">
+                        <div id="emptyMessage" class="text-center opacity-75 py-5">
+                            <i class="fas fa-inbox fa-3x mb-3"></i>
+                            <p>No history yet. Generate explanations to see them here.</p>
+                        </div>
+                    </div>
+
+                    <!-- STATISTICS -->
+                    <div id="statisticsSection" class="mt-4" style="display: none;">
+                        <h4><i class="fas fa-chart-pie"></i> Language Usage Statistics</h4>
+                        <div id="chart" class="chart-area"></div>
+                        <p class="text-center text-secondary small mt-2">
+                            Based on your explanation history
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="text-center text-secondary py-4 mt-4">
+            © <span id="currentYear"></span> Code Sense — AI Code Explanation Tool
+        </footer>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/app.js"></script>
+
+</body>
+</html>
